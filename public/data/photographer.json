@@ -1,0 +1,42 @@
+{
+  "name": "RAFIKI WA NDOTO",
+  "tagline": "Friend of Dreams - Supporting Orphans",
+  "biography": {
+    "philosophy": "Every child has a dream. What they need is a friend to walk with them. RAFIKI WA NDOTO means “Friend of Dreams”, symbolizing emotional support, trust, and commitment rather than distant or one-time donations. We focus on long-term impact, transparency, and personal involvement.",
+    "background": "Many people want to help orphans but face challenges such as lack of trust in charitable organizations, limited transparency on how donations are used, and no personal connection with the beneficiaries. At the same time, many orphans lack access to consistent support systems that nurture their dreams and talents.",
+    "experience": "We provide a centralized digital platform that enables transparent and trackable donations, allows individuals to volunteer their time, skills, or services, shares real stories, progress updates, and impact reports, and builds trust through accountability and open reporting.",
+    "currentFocus": "Our core idea is to transform donations and volunteer efforts into real opportunities such as education, healthcare, mentorship, and life skills for orphans. We aim to create a trusted digital bridge between human kindness and the dreams of orphaned children."
+  },
+  "contact": {
+    "email": "contact@rafikiwandoto.org",
+    "phone": "+255 123 456 789"
+  },
+  "clients": [
+    {
+      "category": "Impact Areas",
+      "clients": [
+        "Education Support",
+        "Healthcare Access",
+        "Mentorship Programs",
+        "Basic Needs Provision",
+        "Talent Development",
+        "Community Integration"
+      ]
+    },
+    {
+      "category": "Partners",
+      "clients": [
+        "Local NGOs",
+        "International Donors",
+        "Community Volunteers",
+        "Educational Institutions",
+        "Medical Facilities",
+        "Corporate Sponsors"
+      ]
+    }
+  ],
+  "portraitImage": {
+    "src": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+    "alt": "Children smiling and learning together"
+  }
+}

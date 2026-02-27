@@ -1,0 +1,35 @@
+{
+  "id": "healthcare",
+  "slug": "healthcare",
+  "title": "Healthcare Access",
+  "description": "Ensuring physical and mental well-being through medical checkups, health insurance, and nutrition programs.",
+  "longDescription": "Health is fundamental. We ensure regular checkups, emergency medical funds, and health insurance for all children under our care. We also focus on nutrition and mental health support.",
+  "goals": [
+    "Ensure 100% health insurance coverage",
+    "Provide daily nutritious meals",
+    "Conduct quarterly medical camps"
+  ],
+  "impact": [
+    "Zero major illnesses this year",
+    "All children vaccinated",
+    "Mental health support established"
+  ],
+  "coverImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+  "year": "Ongoing",
+  "location": "Tanzania",
+  "images": [
+    {
+      "src": "https://images.unsplash.com/photo-1579684385180-164e742e87df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+      "alt": "Medical checkup",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+      "alt": "Doctor visiting children",
+      "width": 1000,
+      "height": 1500
+    }
+  ],
+  "featured": false
+}

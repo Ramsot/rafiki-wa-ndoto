@@ -1,0 +1,35 @@
+{
+  "id": "mentorship",
+  "slug": "mentorship",
+  "title": "Mentorship Programs",
+  "description": "Connecting children with role models who guide them in life skills, career choices, and personal growth.",
+  "longDescription": "Beyond basic needs, children need guidance. Our mentorship program pairs children with role models who help them navigate life, discover their talents, and plan their future careers.",
+  "goals": [
+    "Recruit 50 new mentors",
+    "Launch career guidance workshops",
+    "Establish alumni network"
+  ],
+  "impact": [
+    "30 active mentorship pairs",
+    "5 vocational training graduates",
+    "Improved self-confidence reported"
+  ],
+  "coverImage": "https://images.unsplash.com/photo-1531545514256-b1400bc00f31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+  "year": "Ongoing",
+  "location": "Global",
+  "images": [
+    {
+      "src": "https://images.unsplash.com/photo-1529070538774-1843cb3265df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+      "alt": "Mentorship session",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+      "alt": "Group discussion",
+      "width": 1000,
+      "height": 1500
+    }
+  ],
+  "featured": true
+}

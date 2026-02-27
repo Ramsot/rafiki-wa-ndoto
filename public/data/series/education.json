@@ -1,0 +1,41 @@
+{
+  "id": "education",
+  "slug": "education",
+  "title": "Education Support",
+  "description": "Providing quality education to orphaned children through scholarships, school supplies, and learning resources.",
+  "longDescription": "In many communities, education is a luxury. We bridge this gap by providing scholarships, school uniforms, books, and creating safe learning environments. Our goal is to ensure every child completes primary and secondary education.",
+  "goals": [
+    "Sponsor 100 children per year",
+    "Build 2 new classrooms",
+    "Provide 500 textbooks"
+  ],
+  "impact": [
+    "50 children currently sponsored",
+    "95% pass rate",
+    "1 new library built"
+  ],
+  "coverImage": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+  "year": "Ongoing",
+  "location": "Tanzania",
+  "images": [
+    {
+      "src": "https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+      "alt": "Classroom session",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+      "alt": "Students studying",
+      "width": 1000,
+      "height": 1500
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1529390079861-591de354faf5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+      "alt": "School supplies distribution",
+      "width": 1000,
+      "height": 667
+    }
+  ],
+  "featured": true
+}

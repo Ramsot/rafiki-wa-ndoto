@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Sarah",
+    "age": 10,
+    "dream": "To be a Doctor",
+    "story": "Sarah lost her parents at a young age. She loves science and wants to help others.",
+    "progress": "Enrolled in Grade 4, Top of her class in Science.",
+    "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+    "needs": ["School Fees", "Medical Checkup"]
+  },
+  {
+    "id": "2",
+    "name": "John",
+    "age": 12,
+    "dream": "To be an Engineer",
+    "story": "John is passionate about building things. He needs support for secondary education.",
+    "progress": "Completed Primary School with A grades.",
+    "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+    "needs": ["Laptop", "Mentorship"]
+  },
+  {
+    "id": "3",
+    "name": "Amani",
+    "age": 8,
+    "dream": "To be a Teacher",
+    "story": "Amani loves reading stories to other kids. She needs books and school supplies.",
+    "progress": "Learning to read English fluently.",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+    "needs": ["Books", "School Uniform"]
+  }
+]
